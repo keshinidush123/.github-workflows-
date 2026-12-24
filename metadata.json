@@ -1,0 +1,6 @@
+{
+  "name": "કેશવ",
+  "description": "Offline screen recorder, full video editor with Retro VHS & motion tools, and 140p–Original target-size video compressor for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

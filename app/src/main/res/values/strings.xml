@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">કેશવ</string>
+    <string name="app_version_label">v1.0.0 · 2026-12-24</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_record">Record</string>
+    <string name="nav_edit">Edit FX</string>
+    <string name="nav_compress">Compress</string>
+    <string name="nav_library">Library</string>
+
+    <!-- Retro Edit Screen -->
+    <string name="edit_title">Retro VHS Studio</string>
+    <string name="edit_subtitle">1990s Doordarshan VHS, Neon CRT Frames, Twirl &amp; Devanagari Captions</string>
+    <string name="edit_pick_video">Pick Video</string>
+    <string name="edit_empty_title">Select a video to stylize</string>
+    <string name="edit_empty_hint">Rotate, move, zoom, slide, trim, adjust colors, add Retro VHS &amp; neon CRT frames, and style captions — all 100% offline on your device.</string>
+    <string name="edit_presets_label">Style Presets</string>
+    <string name="edit_subtitle_card_title">Caption &amp; Text Overlay</string>
+    <string name="edit_frame_card_title">Neon CRT Frame &amp; Skew</string>
+    <string name="edit_fx_card_title">Analog VHS &amp; Retro FX</string>
+    <string name="edit_export_button">Export Edited MP4</string>
+    <string name="edit_cancel_button">Cancel Export</string>
+    <string name="edit_log_title">Renderer Log</string>
+    <string name="edit_480p_title">480p Analog Softness</string>
+    <string name="edit_480p_subtitle">Downscale to classic broadcast softness (never upscales)</string>
+    <string name="edit_before">Before</string>
+    <string name="edit_after">After</string>
+    <string name="badge_edited">FX</string>
+    <string name="filter_edited">Edited</string>
+
+    <!-- Record Screen -->
+    <string name="record_title">Screen Recorder</string>
+    <string name="record_subtitle">Capture full screen to MP4 (H.264 / AAC)</string>
+    <string name="record_status_idle">Ready to capture</string>
+    <string name="record_status_recording">Recording live</string>
+    <string name="record_status_paused">Paused</string>
+    <string name="record_status_post_processing">Optimizing file…</string>
+    <string name="record_start">Start Recording</string>
+    <string name="record_stop">Stop</string>
+    <string name="record_pause">Pause</string>
+    <string name="record_resume">Resume</string>
+    <string name="record_cancel">Cancel</string>
+    <string name="record_quality_label">Quality Preset</string>
+    <string name="record_fps_label">Frame Rate (FPS)</string>
+    <string name="record_audio_title">Record Microphone Audio</string>
+    <string name="record_audio_subtitle">AAC audio track alongside screen video</string>
+    <string name="record_small_look_title">Small File, Original Look (HEVC)</string>
+    <string name="record_small_look_subtitle">Re-encode to H.265 after stop (falls back to H.264)</string>
+    <string name="record_auto_compress_title">Compress After Recording</string>
+    <string name="record_auto_compress_subtitle">Auto-shrink to your target MB as soon as you stop</string>
+    <string name="record_keep_original_title">Keep Original Raw Recording</string>
+    <string name="record_target_mb_label">Target Size: %1$s MB</string>
+    <string name="record_no_upscale_note">Never upscales smaller screens. Even dimensions enforced.</string>
+    <string name="record_log_title">Session Log</string>
+    <string name="record_copy_log">Copy Log</string>
+    <string name="record_clear_log">Clear</string>
+    <string name="record_copied_log">Log copied to clipboard</string>
+    <string name="record_mic_permission_denied">Microphone permission denied. Recording video without audio.</string>
+    <string name="record_notification_title">કેશવ Recording</string>
+    <string name="record_notification_text">Capturing screen at %1$s · %2$d fps</string>
+    <string name="record_notification_stop">Stop</string>
+    <string name="record_notification_channel">Screen Recording</string>
+
+    <!-- Compress Screen -->
+    <string name="compress_title">Video Compressor</string>
+    <string name="compress_subtitle">Stream-transcode MP4, MKV, MOV, WebM &amp; more</string>
+    <string name="compress_pick_video">Pick Video</string>
+    <string name="compress_change_video">Change</string>
+    <string name="compress_empty_title">No video selected</string>
+    <string name="compress_empty_hint">Choose any video from your gallery — even multi-GB files are streamed safely without loading into RAM.</string>
+    <string name="compress_mode_target">Target MB</string>
+    <string name="compress_mode_original_small">Original Look</string>
+    <string name="compress_mode_preset">Quality Preset</string>
+    <string name="compress_target_label">Target File Size (1–50 MB)</string>
+    <string name="compress_speed_label">Encoding Priority</string>
+    <string name="compress_output_name_label">Output File Name</string>
+    <string name="compress_start">Compress Video</string>
+    <string name="compress_cancel">Cancel</string>
+    <string name="compress_cancelling">Cancelling…</string>
+    <string name="compress_plan_title">Bitrate &amp; Scale Plan</string>
+    <string name="compress_log_title">Transcoder Log</string>
+    <string name="compress_original_look_desc">Keeps source resolution &amp; FPS untouched. Uses HEVC (H.265) high-efficiency encoding (H.264 fallback) to cut size by ~40–65%%.</string>
+    <string name="compress_preset_desc">Downscales only when larger than preset height and caps FPS to save space while staying sharp.</string>
+    <string name="compress_error_min_size">Video bitrate would drop below 40 kbps (%1$d kbps). Minimum practical size for this video is about %2$.1f MB.</string>
+    <string name="compress_result_saved">Saved %1$.1f MB (%2$d%% smaller)</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">Saved Clips</string>
+    <string name="library_subtitle">Recordings &amp; compressed MP4 files</string>
+    <string name="library_empty_title">No clips saved yet</string>
+    <string name="library_empty_hint">Record your screen, apply Retro FX, or compress a video to see your clips here for playback, sharing, and quick editing.</string>
+    <string name="library_play">Play</string>
+    <string name="library_share">Share</string>
+    <string name="library_delete">Delete</string>
+    <string name="library_recompress">Compress</string>
+    <string name="library_delete_confirm_title">Delete Clip?</string>
+    <string name="library_delete_confirm_body">Remove \"%1$s\" permanently from device storage?</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_export">Save to Movies</string>
+    <string name="export_success">Saved to Movies/ClipShrink</string>
+
+    <!-- Player & Error -->
+    <string name="player_close">Close Player</string>
+    <string name="error_dialog_title">Operation Failed</string>
+    <string name="badge_hevc">HEVC</string>
+    <string name="badge_h264">H.264</string>
+    <string name="badge_recording">REC</string>
+    <string name="badge_compressed">CMP</string>
+    <string name="filter_all">All</string>
+    <string name="filter_recorded">Recorded</string>
+    <string name="filter_compressed">Compressed</string>
+    <string name="info_duration">Duration</string>
+    <string name="info_resolution">Resolution</string>
+    <string name="info_fps">FPS</string>
+    <string name="info_audio">Audio</string>
+    <string name="info_size">Size</string>
+    <string name="audio_yes">Yes</string>
+    <string name="audio_no">No</string>
+    <string name="cd_app_logo">કેશવ logo</string>
+    <string name="cd_video_thumbnail">Video preview thumbnail</string>
+    <string name="cd_toggle_theme">Toggle color theme</string>
+    <string name="cd_more_options">More options</string>
+</resources>
